@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ocean Conservation</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#eef9ff;
+    color:#023047;
+}
+
+header{
+    background:
+    linear-gradient(rgba(0,60,100,0.6), rgba(0,60,100,0.6)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.4rem;
+    max-width:700px;
+}
+
+.btn{
+    margin-top:25px;
+    display:inline-block;
+    padding:12px 25px;
+    background:#00b4d8;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0096c7;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:100;
+    background:#023e8a;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#90e0ef;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0077b6;
+    font-size:2.5rem;
+}
+
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    max-width:500px;
+    border-radius:15px;
+}
+
+.about-text{
+    flex:1;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#0077b6;
+    margin-bottom:10px;
+}
+
+.members{
+    background:#caf0f8;
+    border-radius:20px;
+    padding:40px;
+}
+
+.members ul{
+    list-style:none;
+    text-align:center;
+}
+
+.members li{
+    padding:10px;
+    font-size:1.2rem;
+}
+
+footer{
+    background:#023e8a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌊 Ocean Conservation</h1>
+    <p>
+        Protecting our oceans means protecting marine life,
+        preserving biodiversity, and ensuring a healthier planet
+        for future generations.
+    </p>
+
+    <a href="#about" class="btn">Learn More</a>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#threats">Threats</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#members">Members</a>
+</nav>
+
+<section id="about">
+    <h2 class="section-title">About Ocean Conservation</h2>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80">
+
+        <div class="about-text">
+            <p>
+                Ocean conservation focuses on protecting marine ecosystems and
+                ensuring the sustainable use of ocean resources. Oceans cover
+                more than 70% of Earth's surface and produce over half of the
+                oxygen we breathe.
+            </p>
+            <br>
+            <p>
+                Healthy oceans support marine biodiversity, regulate climate,
+                provide food resources, and contribute significantly to the
+                global economy. Conserving marine environments is essential
+                for maintaining ecological balance and human well-being.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="threats">
+    <h2 class="section-title">Major Threats to Oceans</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1618477462146-050d2767eac4?auto=format&fit=crop&w=900&q=80">
+            <div class="card-content">
+                <h3>Plastic Pollution</h3>
+                <p>
+                    Millions of tons of plastic waste enter oceans yearly,
+                    harming marine animals through ingestion and entanglement.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?auto=format&fit=crop&w=900&q=80">
+            <div class="card-content">
+                <h3>Overfishing</h3>
+                <p>
+                    Unsustainable fishing practices reduce fish populations
+                    and disrupt marine food chains.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=900&q=80">
+            <div class="card-content">
+                <h3>Climate Change</h3>
+                <p>
+                    Rising ocean temperatures and acidification damage coral
+                    reefs and threaten marine biodiversity.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="solutions">
+    <h2 class="section-title">Solutions</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="card-content">
+                <h3>♻ Reduce Plastic Use</h3>
+                <p>
+                    Replace single-use plastics with reusable alternatives
+                    such as bottles, bags, and containers.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>🐠 Protect Marine Habitats</h3>
+                <p>
+                    Support marine protected areas and conservation programs
+                    that safeguard marine species.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <h3>🌎 Join Cleanup Activities</h3>
+                <p>
+                    Participate in beach and coastal cleanup programs to
+                    prevent pollution from reaching the ocean.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="members">
+    <h2 class="section-title">Project Members</h2>
+
+    <div class="members">
+        <ul>
+            <li>Franz Mary Salimbot</li>
+            <li>Chrysler Tesaluna</li>
+            <li>Minerva Emperado</li>
+            <li>Syriel Magno</li>
+            <li>Emmanuel Mancao</li>
+            <li>Adrian Carillo</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>
+        Ocean Conservation Project © 2026
+        <br>
+        Protect Our Oceans, Preserve Our Future.
+    </p>
+</footer>
+
+</body>
+</html>
